@@ -1,0 +1,7 @@
+Codomax Generative AI Internship policy notes
+
+Module 04 is titled RAG, Embeddings & Vector Databases. The learning objective is to build a document-grounded question-answering assistant and explain how retrieval reduces unsupported answers. Students should use sources they are permitted to share and should keep API keys out of source control.
+
+For this sample project, the recommended embedding model is sentence-transformers/all-MiniLM-L6-v2. It produces 384-dimensional vectors. Normalize vectors to unit L2 length; then the inner product between two vectors equals their cosine similarity. The offline demo uses a deterministic hash embedder so it can run without downloading model weights or calling a paid service.
+
+The project demonstrates PDF, Markdown, and text ingestion; chunking with overlap; exact vector search; hybrid retrieval; source citations; and explicit abstention when the retrieved material does not support an answer. The sample policy is illustrative project content, not an official institutional policy.
